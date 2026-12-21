@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300..700&amp;display=swap">
 <link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <div id="loader" class="loader" aria-hidden="true"><img src="assets/img/logo-marfil.png" alt=""><div class="loader-bar"><div></div></div><p>CONSULTORÍA · ARQUITECTURA · CONSTRUCCIÓN</p></div>
@@ -16,10 +17,10 @@
 
 <!-- HERO A PANTALLA COMPLETA -->
 <section class="hero" style="position:relative;height:100vh;min-height:720px;max-height:1000px;overflow:hidden;background:#2A2926;color:#F3EFE7">
-<img loading="lazy" src="assets/img/oficina-open-1.jpg" alt="Oficinas Santroni Parsons: área abierta con jardineras de madera y luz natural" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+<img class="hero-slide is-active" src="assets/img/oficina-open-1.jpg" alt="Oficinas Santroni Parsons: área abierta con jardineras de madera y luz natural" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><img class="hero-slide" src="assets/img/casa-sala-principal.jpg" alt="Sala principal de Casa Loro con sofá curvo y panel de madera" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><img class="hero-slide" src="assets/img/res-fachada.jpg" alt="Fachada residencial con portones de madera y muro de piedra" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
 <div class="hero-shade" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,29,27,.35) 0%,rgba(30,29,27,.05) 30%,rgba(30,29,27,.25) 55%,rgba(30,29,27,.78) 100%)"></div>
 
-<header style="position:absolute;left:0;right:0;top:0;z-index:10;padding:20px 0 0">
+<header class="site-header" style="position:fixed;left:0;right:0;top:0;z-index:50;padding:20px 0 0">
 <div class="wrap"><nav aria-label="Principal" style="display:flex;align-items:center;justify-content:space-between;gap:24px;background:rgba(251,249,245,0.92);backdrop-filter:blur(10px);border:1px solid rgba(226,219,205,.6);border-radius:14px;padding:12px 14px 12px 22px;color:#2A2926">
 <a href="index.html" aria-label="Design &amp; Build, inicio"><img loading="lazy" src="assets/img/logo-color.png" alt="Design &amp; Build by Javier Rafel" style="height:40px;width:auto;display:block"></a>
 <div class="navlinks" style="display:flex;gap:34px;font-size:15px;color:#3E3C38">
@@ -29,6 +30,7 @@
 </nav><div id="mobile-menu" class="mobile-menu" hidden><nav aria-label="Menú móvil"><a href="index.html" aria-current="page">Inicio</a><a href="quienes-somos.html">Quiénes somos</a><a href="proyectos.html">Proyectos</a><a href="equipo.html">Equipo</a><a href="#">Insights</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#contacto">Hablemos de tu proyecto</a></div></div>
 </header>
 
+<div class="scroll-cue" aria-hidden="true"><span>Desliza para descubrir</span><i></i></div>
 <div class="wrap hero-content" style="position:absolute;left:0;right:0;bottom:40px">
 <h1 style="margin:0;font-weight:500;font-size:clamp(48px,6.4vw,96px);line-height:.98;letter-spacing:-0.035em;max-width:860px;text-shadow:0 2px 24px rgba(0,0,0,.18)">El espacio comienza con <span style="color:#F0B89E">las personas</span></h1>
 <p style="margin:24px 0 0;max-width:480px;font-size:17px;line-height:1.6;color:#E9E3D7">Transformamos necesidades en soluciones de arquitectura, ingeniería y construcción, integrando diseño, funcionalidad y ejecución en cada proyecto.</p>
@@ -151,6 +153,7 @@
 </div>
 </footer>
 </div>
+<script src="assets/js/vendor/lenis.min.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -18,11 +18,22 @@ Sitio corporativo estático (HTML, CSS y JavaScript, sin dependencias) construid
 ```
 assets/
   css/styles.css   estilos compartidos y adaptación a móvil
-  js/main.js       pantalla de carga, menú móvil, preguntas y filtros
+  js/main.js       pantalla de carga, menú móvil, preguntas, filtros y animaciones
+  js/vendor/       Lenis 1.3.32 (scroll suave, licencia MIT)
   img/             fotografías, logotipos y bocetos de marca
 ```
 
 Identidad: tipografía Onest (Google Fonts); terracota `#A1472C`, verde oliva `#5A5E3B`, marfil `#F3EFE7` y carbón `#2A2926`.
+
+## Animaciones
+
+- Scroll suave (Lenis).
+- Hero con tres fotos que se alternan cada 6 s, sincronizadas con las tarjetas de «Proyectos recientes» (barra de progreso; al pasar el cursor por una tarjeta cambia la foto).
+- Entrada del hero, indicador «Desliza para descubrir» y titulares que aparecen palabra por palabra.
+- Textos y tarjetas que suben al entrar en pantalla; fotos que se descubren de abajo hacia arriba, con paralaje suave en las grandes.
+- Navegación que se oculta al bajar y vuelve al subir.
+- Cortina color carbón entre páginas.
+- Todo se desactiva si el sistema pide reducir el movimiento.
 
 ## Ver en local
 
