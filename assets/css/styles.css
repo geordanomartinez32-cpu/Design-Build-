@@ -59,6 +59,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid #A1472C; outline-offs
 @keyframes load { from { transform: scaleX(.08); } to { transform: scaleX(1); } }
 
 @media (max-width: 900px) {
+  .hero-shade { background: linear-gradient(180deg, rgba(30,29,27,.45), rgba(30,29,27,.72)) !important; }
+  .hero { height: auto !important; max-height: none !important; min-height: 100svh; }
+  .hero-content { position: relative !important; bottom: auto !important; padding-top: 150px !important; padding-bottom: 40px !important; }
   .wrap { padding: 0 20px; }
   .navlinks, .nav-cta { display: none !important; }
   .menu-btn { display: flex; }
